@@ -1,0 +1,1 @@
+# rastlinkovocf.sk.github.io
